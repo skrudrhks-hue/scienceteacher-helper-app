@@ -1,0 +1,172 @@
+:root {
+  /* 따뜻하고 편안한 파스텔 & 베이지 톤 팔레트 */
+  --bg-color: #fcf9f2; /* 아주 연한 베이지 바탕 */
+  --container-bg: #ffffff; /* 하얀색 컨테이너 바탕 */
+  --primary-color: #ffb8a1; /* 부드러운 코랄/파스텔 오렌지 (버튼 등) */
+  --primary-hover: #fa9c80; /* 버튼 호버 색상 */
+  --secondary-color: #f1ebd8; /* 표 헤더 등 연한 베이지 */
+  --text-main: #4a4543; /* 부드러운 짙은 갈색 텍스트 */
+  --text-light: #7b7471;
+  --border-color: #e5ded3;
+}
+
+body {
+  font-family: 'Gowun Dodum', sans-serif; /* 부드럽고 따뜻한 한글 폰트 */
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  background-color: var(--container-bg);
+  width: 90%;
+  max-width: 600px;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  font-size: 1.8rem;
+  margin: 0 0 10px 0;
+  color: var(--text-main);
+}
+
+.subtitle {
+  color: var(--text-light);
+  font-size: 1rem;
+  margin: 0;
+}
+
+.selection-area {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.select-group {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.select-group label {
+  font-size: 1.05rem;
+  font-weight: bold;
+}
+
+.select-group select {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid var(--border-color);
+  border-radius: 12px;
+  font-size: 1rem;
+  font-family: 'Gowun Dodum', sans-serif;
+  color: var(--text-main);
+  background-color: #faf9f6;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.select-group select:focus {
+  border-color: var(--primary-color);
+}
+
+.select-group select:disabled {
+  background-color: #eeeae4;
+  cursor: not-allowed;
+  color: #999;
+}
+
+.prepare-btn {
+  width: 100%;
+  padding: 15px 20px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  font-family: 'Gowun Dodum', sans-serif;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(255, 184, 161, 0.4);
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+.prepare-btn:hover {
+  background-color: var(--primary-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(250, 156, 128, 0.5);
+}
+
+.prepare-btn:active {
+  transform: translateY(0);
+}
+
+/* 결과 표출 영역 */
+.result-area {
+  width: 100%;
+  border-top: 2px dashed var(--border-color);
+  padding-top: 30px;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.result-area.hidden {
+  display: none;
+}
+
+.result-title {
+  font-size: 1.3rem;
+  margin-top: 0;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.preparation-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+}
+
+.preparation-table th, .preparation-table td {
+  padding: 15px;
+  border: 1px solid var(--border-color);
+  text-align: left;
+}
+
+.preparation-table th {
+  background-color: var(--secondary-color);
+  font-weight: bold;
+  width: 30%;
+  text-align: center;
+}
+
+.preparation-table td {
+  line-height: 1.5;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

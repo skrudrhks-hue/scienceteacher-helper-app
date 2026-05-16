@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>6학년 과학 수업 준비물 안내</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- 구글 폰트 적용 (따뜻하고 부드러운 느낌의 폰트) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="container">
+    <header class="header">
+      <h1>🧑‍🔬 6학년 과학 수업 준비 도우미</h1>
+      <p class="subtitle">아이스크림 미디어 교과서 기준</p>
+    </header>
+
+    <!-- 단원 및 차시 선택 영역 -->
+    <main class="selection-area">
+      <div class="select-group">
+        <label for="unit-select">단원 선택</label>
+        <select id="unit-select">
+          <option value="">단원을 선택해주세요</option>
+          <option value="1">1. 과학자처럼 탐구해 볼까요</option>
+          <option value="2">2. 지구와 달의 운동</option>
+          <option value="3">3. 여러 가지 기체</option>
+          <option value="4">4. 식물의 구조와 기능</option>
+          <option value="5">5. 빛과 렌즈</option>
+        </select>
+      </div>
+
+      <div class="select-group">
+        <label for="lesson-select">차시 선택</label>
+        <select id="lesson-select" disabled>
+          <option value="">먼저 단원을 선택해주세요</option>
+        </select>
+      </div>
+
+      <button id="prepare-btn" class="prepare-btn">✨ 수업 준비하기</button>
+    </main>
+
+    <!-- 결과 표출 영역 -->
+    <section id="result-area" class="result-area hidden">
+      <h2 id="result-title" class="result-title"></h2>
+      <table class="preparation-table">
+        <thead>
+          <tr>
+            <th>구분</th>
+            <th>내용</th>
+          </tr>
+        </thead>
+        <tbody id="result-tbody">
+          <!-- 자바스크립트를 통해 데이터가 들어갈 자리 -->
+        </tbody>
+      </table>
+    </section>
+  </div>
+
+  <script src="app.js?v=5"></script>
+</body>
+</html>
